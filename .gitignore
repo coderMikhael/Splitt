@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Next.js & TypeScript build outputs
+.next/
+out/
+build/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Local runtime SQLite database & environment files
+data/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.local
+.env.*.local
+
+# Logs & OS artifacts
+*.log
+.DS_Store
